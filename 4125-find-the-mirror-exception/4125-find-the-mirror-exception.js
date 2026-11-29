@@ -3,13 +3,24 @@
  * @return {number}
  */
 var findMirrorException = function (nums) {
-    const set = new Set(nums)
+    const set = new Set(nums);
 
-    for (num of nums) {
-        const reversed = Number(num.toString().split("").reverse().join(""))
-        if (!set.has(reversed)) {
-            return num
+    function reverseNumber(num) {
+        let reversed = 0;
+
+        while (num > 0) {
+            reversed = reversed * 10 + (num % 10);
+            num = Math.floor(num / 10);
+        }
+
+        return reversed;
+    }
+
+    for (const num of nums) {
+        if (!set.has(reverseNumber(num))) {
+            return num;
         }
     }
-    return -1
+
+    return -1;
 };
