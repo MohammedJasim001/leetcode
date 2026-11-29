@@ -5,10 +5,10 @@
 var findMirrorException = function (nums) {
     const set = new Set(nums)
 
-    for (x of set) {
-        const reversed = Number(x.toString().split("").reverse().join(""))
+    for (num of nums) {
+        const reversed = Number(num.toString().split("").reverse().join(""))
         if (!set.has(reversed)) {
-            return x
+            return num
         }
     }
     return -1
