@@ -3,11 +3,17 @@
  * @return {number}
  */
 var minRotations = function (s) {
-    let ans = 0
-    s = "0" + s
-    for (i = 0; i < s.length - 1; i++) {
-        let d = Math.abs(s[i] - s[i + 1])
-        ans += (Math.min(d, 10 - d))
+    let ans = 0;
+    let prev = 0;
+
+    for (let i = 0; i < s.length; i++) {
+        let curr = Number(s[i]);
+        let d = Math.abs(curr - prev);
+
+        ans += Math.min(d, 10 - d);
+
+        prev = curr;
     }
-    return ans
+
+    return ans;
 };
