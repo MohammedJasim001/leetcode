@@ -5,15 +5,16 @@
  * @return {number}
  */
 var calculateScore = function (word, chars, limits) {
-    let total = 0
-    for (let i = 0; i < chars.length; i++) {
-        let count = 0
-        for (let j = 0; j < word.length; j++) {
+    let count = 0
+    for (i = 0; i < chars.length; i++) {
+        for (j = 0; j < word.length; j++) {
             if (chars[i] === word[j]) {
-                count++
+                if (limits[i] > 0) {
+                    count++
+                    limits[i] -= 1
+                }
             }
         }
-        total += Math.min(count, limits[i])
     }
-    return total
+    return count
 };
