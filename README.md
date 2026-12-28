@@ -262,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/MohammedJasim001/leetcode/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3838-weighted-word-mapping](https://github.com/MohammedJasim001/leetcode/tree/master/3838-weighted-word-mapping) |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/MohammedJasim001/leetcode/tree/master/3992-rearrange-string-to-avoid-character-pair) |
+| [4106-find-mismatched-segments-between-two-strings](https://github.com/MohammedJasim001/leetcode/tree/master/4106-find-mismatched-segments-between-two-strings) |
 ## Math
 |  |
 | ------- |
